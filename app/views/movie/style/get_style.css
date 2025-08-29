@@ -1,0 +1,66 @@
+.imgMovies {
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  border-color: #00008b;
+  padding: 10px;
+}
+
+.container {
+  position: relative;
+  margin: 0 auto;
+}
+
+.container .content {
+  position: absolute;
+  top: 0;
+  background: rgb(0, 0, 0);
+  background: rgba(0, 0, 0, 0.8);
+  color: #f1f1f1;
+  width: 97.4%;
+  padding: 20px;
+}
+
+.TitulosFilmes {
+  line-height: 200%;
+}
+
+.navbar {
+  background: rgba(0, 0, 255, 0.3);
+}
+
+.centered {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.texto {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nomes {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.body {
+  background: rgb(0, 0, 0);
+  background: radial-gradient(
+    circle,
+    rgba(0, 0, 0, 1) 27%,
+    rgba(0, 3, 64, 1) 71%,
+    rgba(0, 3, 56, 1) 100%
+  );
+}
